@@ -1,5 +1,7 @@
 # musicplayer
 
+app名字原本叫“音乐盒子”，后来想着有点不够直观，不利于搜索等等，所以改名叫“音乐播放器-绿色纯净版”，但是由于申请《软件著作权》时使用的是“音乐盒子”，所以这个名字暂时还不能丢掉。
+
 ## iOS
 
 目前已上架，[App Store](https://apps.apple.com/us/app/music-player-offline-green/id6749602806)
